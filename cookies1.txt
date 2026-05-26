@@ -1,0 +1,11 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+cdn.discordapp.com	TRUE	/	FALSE	1999999999	__dcfduid	d6fc7100595011f19e1715303fe14dec
+cdn.discordapp.com	TRUE	/	FALSE	1999999999	__sdcfduid	d6fc7101595011f19e1715303fe14dec1fb5a653281024164cb2333a4e282be41bc378fcdac9b36f04808f3e8acebee3
+cdn.discordapp.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+cdn.discordapp.com	TRUE	/	FALSE	1999999999	__cf_bm	vBZ0DsYOg8DTH.c6aQHyqPrFC0cUB0X_pKT6bM3xSZo-1779833916.421158-1.0.1.1-EflHNAtJnURL9u99tOu5Mfcv5aUfIkdJdoJc6K0KOurJ9qGZ_yPOnHqKHVn2Ga6Q2cans7sSfV0sklJ6PWM3P3Vu9evVzeXyHelxXlpgegIarSwvgVY5FcxR67Vt5WsJ
+discordapp.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.3arbhost.tech	TRUE	/	FALSE	1999999999	3arbhost.sid	s%3AH6icj_tqphNQvCO-QfOY9fRZf-boil1U.FAisAjdKluiorOa5CTpaeP9F8rxpYZfvtDikxitjNsI
+www.3arbhost.tech	TRUE	/	FALSE	1999999999	SameSite	Lax
+www.3arbhost.tech	TRUE	/	FALSE	1999999999	lang	en
+
